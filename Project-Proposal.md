@@ -9,7 +9,7 @@
 
 The functionality is for the weather app to be able to show the current weather in addition to the forecast of the week for the campus of USI. This data will be pulled from an API, where it will be inputted into a web app. This is the first function of the weather app. In addition, we will be creating a map of the campus showcasing whether there are alerts possible students would need to be aware of such as road closures or construction updates. The final function will utlize Weka, this being a machine learning analysis system, in order to allow us to learn if we can predict future weather past the current week. 
  
-	The user base for the weather app is intended for all students, faculty, and staff. In addition the community when it comes to visiting USI for games hosted at the area or in other fields on campus.  
+The user base for the weather app is intended for all students, faculty, and staff. In addition the community when it comes to visiting USI for games hosted at the area or in other fields on campus.  
 
 
 ***
@@ -46,4 +46,4 @@ The technology required is easy to access and use, so I don’t foresee any risk
 
 From the team, there are several qualifications that allow us to construct the project. Considering we have all completed similar coursework from the past few years, we are able to begin with a solid foundation in order to equally start at the same place as a base foundation. Some past coursework that will aid us on the project include, HTML, CSS, JavaScript, machine learning via Weka, and a intermediate ability in programming languages such as C#, Python and more.  
 
-	Some foreseeable risks we find, can be the implementation of the API, and the implementation of Weka. This being acknowledged in the beginning allows us to make key goals upon reaching the implementation stages of these systems. By carefully documenting, we find that we will be able to adjust accordingly, and as needed in order to achieve the completion of the project.  
+Some foreseeable risks we find, can be the implementation of the API, and the implementation of Weka. This being acknowledged in the beginning allows us to make key goals upon reaching the implementation stages of these systems. By carefully documenting, we find that we will be able to adjust accordingly, and as needed in order to achieve the completion of the project.  
